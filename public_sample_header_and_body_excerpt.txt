@@ -1,0 +1,28 @@
+PUBLIC RESEARCH SAMPLE — HEADER EXCERPT
+Source: https://raw.githubusercontent.com/ojasy/Phishing-Email-Analysis/main/samples/First_Email.eml
+Original sample SHA-256 (as stated by source report):
+d7942b86529946bff77914a0569c1c8ee31f6dc3aa647289747cdae21638ddb0
+
+Received: from mail.yobow.cn (183.56.179.169) by
+ DM6NAM04FT068.mail.protection.outlook.com
+Authentication-Results: spf=softfail (sender IP is 183.56.179.169)
+ smtp.mailfrom=sasktel.net; dkim=none; header.d=none;
+ dmarc=none action=none header.from=sasktel.net
+Reply-To: <agentcynthiajamescontact01@gmail.com>
+From: "Mrs Janet Yellen" <p.chambers@sasktel.net>
+Subject: Attention Dear Beneficiary
+Date: Wed, 6 Dec 2023 05:00:12 -0800
+X-Mailer: Microsoft Outlook Express 6.00.2600.0000
+Message-ID: <20231206125957.6414E20EB5FD@mail.yobow.cn>
+Return-Path: p.chambers@sasktel.net
+To: Undisclosed recipients:;
+X-Synology-Spam-Flag: yes
+
+BODY EXCERPT (from the same public .eml):
+The message claims the recipient was selected for COVID-relief funds
+totalling USD 16,000,000, says funds are being delivered in luggage,
+and asks the recipient to choose a "diplomatic agent" by replying.
+It also tells the recipient not to discuss the delivery with others.
+
+NOTE: This is a curated excerpt transcribed from the public raw .eml
+and public analysis. It is NOT the complete original .eml file.
